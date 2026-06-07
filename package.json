@@ -1,0 +1,13 @@
+{
+  "name": "gold-jacket-2026-scorekeeper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared live scoring app for Gold Jacket 2026.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

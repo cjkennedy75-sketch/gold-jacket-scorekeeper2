@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: gold-jacket-2026-scorekeeper
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: gold-jacket-data
+      mountPath: /var/data
+      sizeGB: 1
